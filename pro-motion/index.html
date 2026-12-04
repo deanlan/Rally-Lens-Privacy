@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RallyLens Pro Motion Data</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1c1c1e; --dim: #6e6e73; --bg: #ffffff; --line: #e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f2f2f7; --dim: #98989d; --bg: #000000; --line: #2c2c2e; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 8px; }
+  p, li { margin: 6px 0; }
+  a { color: inherit; }
+  .dim { color: var(--dim); font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+  nav a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="dim"><a href="#en">English</a><a href="#zh">简体中文</a></nav>
+
+<section id="en" lang="en">
+<h1>RallyLens Pro Motion Data</h1>
+<p>The pro forehand and backhand that RallyLens compares your strokes with. They are adapted from the Tennis-MoCap dataset and released here under the same license, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, as that license requires.</p>
+
+<h2>Download</h2>
+<ul>
+  <li><a href="prolib_forehand.json">prolib_forehand.json</a>: forehand</li>
+  <li><a href="prolib_backhand.json">prolib_backhand.json</a>: backhand</li>
+</ul>
+
+<h2>Source</h2>
+<p><em>A tennis action dataset: competitive performance of Caldas-Colombia tennis players</em> (Tennis-MoCap), <a href="https://github.com/jdpulgarin/Tennis-MoCap">github.com/jdpulgarin/Tennis-MoCap</a>. Maintainer: Juan Diego Pulgarin-Giraldo, Universidad Autónoma de Occidente, Colombia. Contributors: Sergio Garcia-Vega, Luis Gerardo Melo-Betancourt, Santiago Ramos-Bermudez, Andres Marino Alvarez-Meza, German Castellanos. Licensed under Creative Commons Attribution-ShareAlike 3.0 Unported.</p>
+<p class="dim">Please cite: Pulgarin-Giraldo J.D., Alvarez-Meza A.M., Melo-Betancourt L.G., Ramos-Bermudez S., Castellanos-Dominguez G. A Similarity Indicator for Differentiating Kinematic Performance Between Qualified Tennis Players. LNCS 10125, pp. 309–317, 2017. <a href="https://doi.org/10.1007/978-3-319-52277-7_38">doi:10.1007/978-3-319-52277-7_38</a></p>
+
+<h2>What was changed</h2>
+<ul>
+  <li><strong>Forehand</strong>, from <code>lvargas_Derecha_7seg.bvh</code> (a high-performance player).</li>
+  <li><strong>Backhand</strong>, from <code>jgacosta_Reves.bvh</code> (a high-performance player).</li>
+</ul>
+<p>For each, one stroke was cut from 2 seconds before contact to just after it and retargeted to a 3D figure. Joint positions, bone rotations, racket pose, joint angles and stroke phases were then computed for every frame. The 3D figure the app draws (MakeHuman) is CC0 and is not part of this release.</p>
+
+<h2>License</h2>
+<p>These files are licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode">CC BY-SA 3.0</a>. You may share and adapt them, including commercially, as long as you credit the original authors and this adaptation, and release your own adaptations under the same license.</p>
+</section>
+
+<hr>
+
+<section id="zh" lang="zh-Hans">
+<h1>RallyLens 高手动作数据</h1>
+<p>RallyLens 里拿来和你对比的高手正手、反手动作。改编自 Tennis-MoCap 数据集，按其许可要求，以同样的 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 许可在这里公开。</p>
+
+<h2>下载</h2>
+<ul>
+  <li><a href="prolib_forehand.json">prolib_forehand.json</a>：正手</li>
+  <li><a href="prolib_backhand.json">prolib_backhand.json</a>：反手</li>
+</ul>
+
+<h2>来源</h2>
+<p><em>A tennis action dataset: competitive performance of Caldas-Colombia tennis players</em>（Tennis-MoCap），<a href="https://github.com/jdpulgarin/Tennis-MoCap">github.com/jdpulgarin/Tennis-MoCap</a>。维护者 Juan Diego Pulgarin-Giraldo（哥伦比亚西方自治大学），贡献者见英文部分。许可：知识共享 署名-相同方式共享 3.0。引用方式见英文部分。</p>
+
+<h2>改动</h2>
+<p>正手取自 <code>lvargas_Derecha_7seg.bvh</code>，反手取自 <code>jgacosta_Reves.bvh</code>，都是高水平选手。各取一拍，从击球前 2 秒截到击球后不久，套到 3D 人偶上，逐帧算出关节位置、骨骼旋转、球拍姿态、关节角度和击球阶段。App 里画的人偶（MakeHuman）是 CC0，不在这次公开的范围内。</p>
+
+<h2>许可</h2>
+<p>这些文件按 <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode">CC BY-SA 3.0</a> 许可提供：可以分享和改编（包括商用），但要署名原作者和本改编，改编后的作品也要用同样的许可发布。</p>
+</section>
+</main>
+</body>
+</html>
