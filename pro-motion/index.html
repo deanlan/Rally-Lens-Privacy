@@ -24,14 +24,15 @@
 
 <section id="en" lang="en">
 <h1>RallyLens Pro Motion Data</h1>
-<p>The pro forehand, two-handed backhand, one-handed backhand and serve that RallyLens compares your strokes with. The one-handed backhand is adapted from the Tennis-MoCap dataset. The forehand, two-handed backhand and serve are rebuilt from a professional player's practice videos, starting from Tennis-MoCap poses. All four are released here under the same license as the dataset, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, as that license requires.</p>
-<p class="dim">Updated 26 December 2026: new forehand, two-handed backhand and serve, used from RallyLens 1.0.7 on.</p>
+<p>The pro forehand, two-handed backhand, one-handed backhand, backhand slice and serve that RallyLens compares your strokes with. The one-handed backhand is adapted from the Tennis-MoCap dataset. The forehand, two-handed backhand, backhand slice and serve are rebuilt from a professional player's practice videos, starting from Tennis-MoCap poses. All five are released here under the same license as the dataset, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, as that license requires.</p>
+<p class="dim">Updated 28 December 2026: added the backhand slice, and every file now also holds the stroke as solved on the app's 3D figure (<code>figure</code>). Used from RallyLens 1.0.7 on.</p>
 
 <h2>Download</h2>
 <ul>
   <li><a href="prolib_forehand.json">prolib_forehand.json</a>: forehand</li>
   <li><a href="prolib_backhand.json">prolib_backhand.json</a>: two-handed backhand</li>
   <li><a href="prolib_backhand_1h.json">prolib_backhand_1h.json</a>: one-handed backhand</li>
+  <li><a href="prolib_slice.json">prolib_slice.json</a>: backhand slice</li>
   <li><a href="prolib_serve.json">prolib_serve.json</a>: serve</li>
 </ul>
 
@@ -44,11 +45,13 @@
   <li><strong>Forehand</strong> (<code>prolib_forehand.json</code>), rebuilt from video. Starting pose and grip from <code>jarua_Derecha_18seg.bvh</code>, the stroke with contact at frame 410. 2.07 s before contact to 0.53 s after.</li>
   <li><strong>Two-handed backhand</strong> (<code>prolib_backhand.json</code>), rebuilt from video. Starting pose and grip from <code>jduribe_Reves.bvh</code>, contact at frame 2033. 2.10 s before contact to 0.50 s after.</li>
   <li><strong>One-handed backhand</strong> (<code>prolib_backhand_1h.json</code>), from <code>astrejos_Reves.bvh</code>, contact at frame 771 (a regular-level player). 2.02 s before contact to 0.58 s after.</li>
+  <li><strong>Backhand slice</strong> (<code>prolib_slice.json</code>), rebuilt from video. Starting pose and grip from <code>astrejos_Reves.bvh</code>, contact at frame 771. The whole stroke was turned 18° to face crosscourt. 2.02 s before contact to 0.58 s after.</li>
   <li><strong>Serve</strong> (<code>prolib_serve.json</code>), rebuilt from video. Starting pose and grip from <code>jarua_Servicio.bvh</code>, contact at frame 1109. 1.65 s before contact to 0.65 s after.</li>
 </ul>
-<p><strong>Rebuilt from video</strong> (forehand, two-handed backhand, serve): one stroke each from publicly posted practice videos of one professional player, filmed by one camera behind the baseline at 60 frames per second. For the forehand and backhand, camera shake was measured and removed. The joints and the racket were marked in the video, and a 3D figure was fitted to them with fixed bone lengths and as little foot sliding as possible. For the serve, the path of the tossed ball gave the distance of the contact point. With a single camera, distances toward and away from the net are less certain than the rest. The files contain no picture or video. The player is not affiliated with RallyLens and does not endorse it.</p>
+<p><strong>Rebuilt from video</strong> (forehand, two-handed backhand, backhand slice, serve): one stroke each from publicly posted practice videos of one professional player, filmed by one camera behind the baseline at 60 frames per second. For the forehand and backhand, camera shake was measured and removed. The joints and the racket were marked in the video, and a 3D figure was fitted to them with fixed bone lengths and as little foot sliding as possible. For the serve, the path of the tossed ball gave the distance of the contact point. With a single camera, distances toward and away from the net are less certain than the rest. The files contain no picture or video. The player is not affiliated with RallyLens and does not endorse it.</p>
 <p><strong>Adapted from motion capture</strong> (one-handed backhand): player levels are the dataset's own labels. One stroke was retargeted to a 3D figure, contact-calibrated (the moment the racket meets the ball is set as time zero; <code>pro.contactFrame</code> gives the matching frame in the source BVH), and trimmed around impact.</p>
-<p>All files cover the windows above at 60 frames per second, with contact at time zero. Joint positions, bone rotations, racket pose, joint angles, stroke phases and the contact point were then computed for every frame. The 3D figure the app draws (MakeHuman) is CC0 and is not part of this release.</p>
+<p>All files cover the windows above at 60 frames per second, with contact at time zero. Joint positions, bone rotations, racket pose, joint angles, stroke phases and the contact point were then computed for every frame.</p>
+<p><strong>Solved on the figure</strong> (<code>figure</code>, all five files): the same stroke fitted to the skeleton of the 3D figure the app draws, as pelvis positions, bone rotations and racket pose per frame. Joints stay within normal ranges, feet stay on the ground, and the racket is kept out of the body, so it differs slightly from the joint positions above. The figure itself (MakeHuman) is CC0 and is not part of this release.</p>
 
 <h2>License</h2>
 <p>These files are licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode">CC BY-SA 3.0</a>. You may share and adapt them, including commercially, as long as you credit the original authors and this adaptation, and release your own adaptations under the same license.</p>
@@ -61,14 +64,15 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>RallyLens 高手动作数据</h1>
-<p>RallyLens 里拿来和你对比的高手正手、双手反拍、单手反拍和发球动作。单手反拍改编自 Tennis-MoCap 数据集；正手、双手反拍和发球照一位职业选手的训练视频重建，起始姿势取自 Tennis-MoCap。四个文件都按该数据集的许可要求，以同样的 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 许可在这里公开。</p>
-<p class="dim">2026 年 12 月 26 日更新：换上新的正手、双手反拍和发球，RallyLens 1.0.7 起使用。</p>
+<p>RallyLens 里拿来和你对比的高手正手、双手反拍、单手反拍、反手切削和发球动作。单手反拍改编自 Tennis-MoCap 数据集；正手、双手反拍、反手切削和发球照一位职业选手的训练视频重建，起始姿势取自 Tennis-MoCap。五个文件都按该数据集的许可要求，以同样的 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 许可在这里公开。</p>
+<p class="dim">2026 年 12 月 28 日更新：加上反手切削；每个文件多了一份解到 App 里 3D 人偶上的动作（<code>figure</code>）。RallyLens 1.0.7 起使用。</p>
 
 <h2>下载</h2>
 <ul>
   <li><a href="prolib_forehand.json">prolib_forehand.json</a>：正手</li>
   <li><a href="prolib_backhand.json">prolib_backhand.json</a>：双手反拍</li>
   <li><a href="prolib_backhand_1h.json">prolib_backhand_1h.json</a>：单手反拍</li>
+  <li><a href="prolib_slice.json">prolib_slice.json</a>：反手切削</li>
   <li><a href="prolib_serve.json">prolib_serve.json</a>：发球</li>
 </ul>
 
@@ -80,11 +84,13 @@
   <li><strong>正手</strong>（<code>prolib_forehand.json</code>）：照视频重建，起始姿势和握拍取自 <code>jarua_Derecha_18seg.bvh</code> 击球在第 410 帧的那一拍。击球前 2.07 秒到击球后 0.53 秒。</li>
   <li><strong>双手反拍</strong>（<code>prolib_backhand.json</code>）：照视频重建，起始姿势和握拍取自 <code>jduribe_Reves.bvh</code> 击球在第 2033 帧的那一拍。击球前 2.10 秒到击球后 0.50 秒。</li>
   <li><strong>单手反拍</strong>（<code>prolib_backhand_1h.json</code>）：取自 <code>astrejos_Reves.bvh</code>，击球在第 771 帧，普通水平选手。击球前 2.02 秒到击球后 0.58 秒。</li>
+  <li><strong>反手切削</strong>（<code>prolib_slice.json</code>）：照视频重建，起始姿势和握拍取自 <code>astrejos_Reves.bvh</code> 击球在第 771 帧的那一拍；整段转了 18°，对着斜线。击球前 2.02 秒到击球后 0.58 秒。</li>
   <li><strong>发球</strong>（<code>prolib_serve.json</code>）：照视频重建，起始姿势和握拍取自 <code>jarua_Servicio.bvh</code> 击球在第 1109 帧的那一拍。击球前 1.65 秒到击球后 0.65 秒。</li>
 </ul>
-<p><strong>照视频重建</strong>（正手、双手反拍、发球）：取自一位职业选手公开发布的训练视频，各一拍，底线后面一台相机拍摄，每秒 60 帧。正手和反手先量出相机的晃动并扣掉。标出关节和球拍，再用 3D 人偶去贴合，骨头长度固定，踩住的脚尽量不滑动；发球的击球点远近是用抛球的轨迹算的。只有一台相机，朝网和离网方向的距离不如其他方向准。文件里没有任何画面。这位选手和 RallyLens 没有关系，也没有为它背书。</p>
+<p><strong>照视频重建</strong>（正手、双手反拍、反手切削、发球）：取自一位职业选手公开发布的训练视频，各一拍，底线后面一台相机拍摄，每秒 60 帧。正手和反手先量出相机的晃动并扣掉。标出关节和球拍，再用 3D 人偶去贴合，骨头长度固定，踩住的脚尽量不滑动；发球的击球点远近是用抛球的轨迹算的。只有一台相机，朝网和离网方向的距离不如其他方向准。文件里没有任何画面。这位选手和 RallyLens 没有关系，也没有为它背书。</p>
 <p><strong>改编自动作捕捉</strong>（单手反拍）：选手水平用的是数据集自己的标注。取一拍，套到 3D 人偶上；校准击球时刻（拍子碰到球的那一刻定为第 0 秒，<code>pro.contactFrame</code> 是它在原 BVH 里的帧号）；在击球前后截取。</p>
-<p>四个文件的时间段见上，每秒 60 帧，击球都在第 0 秒。逐帧算出了关节位置、骨骼旋转、球拍姿态、关节角度、击球阶段和击球点。App 里画的人偶（MakeHuman）是 CC0，不在这次公开的范围内。</p>
+<p>五个文件的时间段见上，每秒 60 帧，击球都在第 0 秒。逐帧算出了关节位置、骨骼旋转、球拍姿态、关节角度、击球阶段和击球点。</p>
+<p><strong>解到人偶上</strong>（<code>figure</code>，五个文件都有）：把同一拍拟合到 App 里那个 3D 人偶的骨架上，每帧给出骨盆位置、骨骼旋转和球拍姿态。关节不超出正常活动范围，脚踩在地面上，球拍不穿过身体，所以和上面的关节位置略有出入。人偶本身（MakeHuman）是 CC0，不在这次公开的范围内。</p>
 
 <h2>许可</h2>
 <p>这些文件按 <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode">CC BY-SA 3.0</a> 许可提供：可以分享和改编（包括商用），但要署名原作者和本改编，改编后的作品也要用同样的许可发布。</p>
